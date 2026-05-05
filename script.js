@@ -1,8 +1,27 @@
 // ===========================
+// NAVIGATION HAMBURGER MENU
+// ===========================
+const hamburger = document.getElementById('hamburger');
+const navLinks = document.getElementById('navLinks');
+
+hamburger.addEventListener('click', () => {
+    hamburger.classList.toggle('active');
+    navLinks.classList.toggle('active');
+});
+
+// Close menu when a link is clicked
+navLinks.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', () => {
+        hamburger.classList.remove('active');
+        navLinks.classList.remove('active');
+    });
+});
+
+// ===========================
 // CART MANAGEMENT
 // ===========================
 const cart = [];
-const WHATSAPP_PHONE = '919042077325'; // Replace with your WhatsApp number (country code + number)
+const WHATSAPP_PHONE = '919876543210'; // Replace with your WhatsApp number (country code + number)
 
 // Get DOM elements
 const cartBtn = document.getElementById('cartBtn');
